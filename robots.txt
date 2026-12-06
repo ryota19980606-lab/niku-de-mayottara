@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://niku-de-mayottara.nikudon-honpo.workers.dev/sitemap.xml

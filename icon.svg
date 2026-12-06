@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="肉で迷ったら">
+  <rect width="512" height="512" rx="96" fill="#b42318"/>
+  <circle cx="168" cy="168" r="84" fill="#fff7ed"/>
+  <path d="M164 115c30 20 47 42 52 69 4 23-8 47-31 62-29 19-69 12-90-15-18-23-17-55 3-79 14-17 34-29 66-37Z" fill="#f97316"/>
+  <path d="M119 178c38 3 68 18 91 43" fill="none" stroke="#7f1d1d" stroke-width="18" stroke-linecap="round"/>
+  <path d="M261 154h128c24 0 44 20 44 44v118c0 24-20 44-44 44H123c-24 0-44-20-44-44v-42h182V154Z" fill="#fff7ed"/>
+  <path d="M155 292h213M155 236h151" fill="none" stroke="#b42318" stroke-width="28" stroke-linecap="round"/>
+</svg>
